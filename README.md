@@ -36,7 +36,17 @@ Google Sheets · rumus lanjutan (`FILTER`, `UNIQUE`, `SORT`, `LET`, `SUMIFS`, `C
 
 ## Dampak
 
-<!-- Isi dengan angka nyata -->
-- Input satu beam: dari **… kali pencatatan → 1 kali**
-- Waktu rekap laporan putus benang: **… → otomatis / real-time**
-- Data tercatat: **± … beam per bulan**
+Time study admin produksi: sebelum (21–30 September 2026, file lama) vs sesudah (19–31 Oktober 2026, sistem ini).
+
+| Indikator | Sebelum | Sesudah | Perubahan |
+|---|---|---|---|
+| File input untuk satu proses | 5 file, 23 sheet | 1 file | 1 sumber data |
+| Waktu input per beam | ±34,3 menit | ±1,06 menit | **−97%** |
+| Laporan harian | ±30 menit | ±2,8 menit | **−91%** |
+| Laporan bulanan | ±4 jam | ±8 menit | **−97%** |
+| Transaksi tercatat ganda | 95% | 0% | **hilang** |
+| Jam kerja admin yang dihemat | | | **±117 jam/bulan** |
+
+- Total putus benang dalam satu bulan kini satu angka dari satu database (sebelumnya berbeda di tiap file).
+- Penamaan supplier dan jenis benang seragam lewat dropdown data master.
+- Langkah input ke sistem ini masuk ke **instruksi kerja resmi** entry data sectional warping.
